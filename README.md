@@ -32,7 +32,7 @@ Inspect exported MCP tool schemas on [Glama MCP Servers](https://glama.ai/mcp/se
 ## Official Packages, Extensions & Pro License
 
 - **crates.io (100% Pure Rust CLI):** `cargo install rust-rag-markdown-ai-extractor` — [https://crates.io/crates/rust-rag-markdown-ai-extractor](https://crates.io/crates/rust-rag-markdown-ai-extractor)
-- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/@Bahadirtash/rust-rag-markdown-ai-extractor](https://glama.ai/mcp/servers/@Bahadirtash/rust-rag-markdown-ai-extractor)
+- **Glama.ai MCP Directory:** [https://glama.ai/mcp/servers/Bahadirtash/rust-rag-markdown-ai-extractor](https://glama.ai/mcp/servers/Bahadirtash/rust-rag-markdown-ai-extractor)
 - **Mozilla Firefox Add-on:** [https://addons.mozilla.org/en-US/firefox/addon/rustmcp-guard-ai-secret-scrubb/](https://addons.mozilla.org/en-US/firefox/addon/rustmcp-guard-ai-secret-scrubb/)
 - **Open VSX (Cursor / Windsurf / VSCodium, Verified):** [https://open-vsx.org/namespace/bahatech](https://open-vsx.org/namespace/bahatech)
 - **24/7 x402 v2 / MonetizedMCP Endpoint (Base USDC):** `https://bahatech-revenue-engine-5imrbgsjoq-ew.a.run.app/mcp`
