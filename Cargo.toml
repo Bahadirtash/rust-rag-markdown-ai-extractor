@@ -4,6 +4,11 @@ version = "1.0.0"
 edition = "2021"
 license = "MIT"
 description = "128MB 100% Rust Ultra-Fast Web to Clean LLM Markdown & JSON-LD RAG Extractor + Standby MCP Server"
+repository = "https://github.com/Bahadirtash/rust-rag-markdown-ai-extractor"
+homepage = "https://omni.bahatechsoftware.com/rustmcp-guard-agent-firewall.html"
+readme = "README.md"
+categories = ["command-line-utilities", "text-processing"]
+keywords = ["markdown", "rag", "llm", "scraper", "mcp"]
 
 [workspace]
 
