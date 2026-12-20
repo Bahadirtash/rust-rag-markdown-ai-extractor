@@ -1,0 +1,8 @@
+# Smithery.ai remote MCP configuration for rust-rag-markdown-ai-extractor
+startCommand:
+  type: "http"
+  configSchema:
+    type: "object"
+    properties: {}
+# Remote Streamable HTTP endpoint: https://rust-rag-markdown-ai-extractor.mcpize.run/mcp
+# Description: 100% Rust zero-bloat HTML-to-Markdown RAG extractor & secret DLP scrubber
