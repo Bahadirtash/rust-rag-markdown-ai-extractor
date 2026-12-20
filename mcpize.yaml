@@ -1,0 +1,18 @@
+version: 1
+name: rust-rag-markdown-ai-extractor
+description: "128MB Rust web-to-Markdown RAG extractor for AI agents."
+runtime: container
+build:
+  dockerfile: Dockerfile
+startCommand:
+  type: http
+  command: /usr/local/bin/actor-bin
+pricing:
+  protocol: x402
+  network: base
+  recipient: "0xaDeB173949D1a810C77f4DF1647BdF011eb010de"
+  asset: usdc
+  tools:
+    - name: fetch_clean_markdown_rag
+      price: "0.01"
+      description: "Convert a URL into clean LLM-ready Markdown with token estimate"
