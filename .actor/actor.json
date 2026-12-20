@@ -1,0 +1,26 @@
+{
+  "actorSpecification": 1,
+  "name": "rust-rag-markdown-ai-extractor",
+  "title": "Ultra-Fast 128MB Rust Web-to-Markdown RAG & AI Agent Reader",
+  "description": "64x lighter 100% Pure Rust alternative to 8GB browser RAG scrapers: converts web pages into clean LLM-ready Markdown, extracts JSON-LD metadata, headings & token estimates, and serves Standby MCP.",
+  "version": "1.0",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "usesStandbyMode": true,
+  "webServerMcpPath": "/mcp",
+  "webServerSchema": "./openapi.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "output": {
+    "actorOutputSchemaVersion": 1,
+    "title": "Clean LLM Markdown & RAG Metadata Dataset",
+    "properties": {
+      "pages": {
+        "type": "string",
+        "title": "Extracted LLM Markdown Pages",
+        "template": "{{links.apiDefaultDatasetUrl}}/items"
+      }
+    }
+  }
+}

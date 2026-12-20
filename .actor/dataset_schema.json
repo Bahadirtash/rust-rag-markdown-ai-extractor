@@ -1,0 +1,25 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "type": "object",
+    "properties": {
+      "url": { "type": "string", "description": "Fetched URL" },
+      "title": { "type": "string", "description": "Extracted page title" },
+      "metaDescription": { "type": "string", "description": "Extracted meta description" },
+      "markdown": { "type": "string", "description": "Noise-stripped LLM-ready Markdown content" },
+      "wordCount": { "type": "integer", "description": "Word count" },
+      "estimatedTokens": { "type": "integer", "description": "Estimated LLM BPE token count" },
+      "jsonLdFound": { "type": "boolean", "description": "Schema.org JSON-LD detected" },
+      "sha256Hash": { "type": "string", "description": "SHA-256 content hash for RAG deduplication" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Clean RAG Markdown Pages",
+      "transformation": {
+        "fields": ["url", "title", "wordCount", "estimatedTokens", "jsonLdFound", "metaDescription", "markdown"]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "title": "Rust Web-to-Markdown RAG Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "Target Web Page URLs",
+      "type": "array",
+      "description": "URLs to fetch and convert into clean, noise-stripped LLM Markdown for RAG, LangChain, LlamaIndex, or AI agents.",
+      "editor": "stringList",
+      "default": [
+        "https://omni.bahatechsoftware.com"
+      ]
+    },
+    "maxCharsPerPage": {
+      "title": "Max Markdown Characters Per Page",
+      "type": "integer",
+      "description": "Truncate Markdown cleanly at token-budget boundary (1000-100000).",
+      "default": 20000
+    }
+  }
+}
